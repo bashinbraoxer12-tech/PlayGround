@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport"="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Horizon: Frontier</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div id="game"></div>
+<div id="vignette"></div>
+<div id="hud">
+ <div class="topbar"><div class="brand"><b>HORIZON</b><span>FRONTIER</span></div><div class="status"><div><i>CASCO</i><span class="bar"><b id="hullBar"></b></span><em id="hullTxt">100</em></div><div><i>ESCUDO</i><span class="bar shield"><b id="shieldBar"></b></span><em id="shieldTxt">100</em></div><div><i>ENERGÍA</i><span class="bar energy"><b id="energyBar"></b></span><em id="energyTxt">80</em></div></div></div>
+ <div id="objective"><small>OBJETIVO ACTIVO</small><strong id="objectiveText">Defiende el sector • 0/3</strong></div>
+ <canvas id="minimap" width="150" height="150"></canvas>
+ <div id="joystick"><div id="stick"></div></div>
+ <button id="fire" class="round fire">⌖<small>DISPARAR</small></button>
+ <button id="warp" class="round ability">↯<small>SALTO</small></button>
+ <button id="shield" class="round ability shieldBtn">◈<small>ESCUDO</small></button>
+ <div id="actionMenu"><button data-panel="hangar">HANGAR</button><button data-panel="map">MAPA</button><button data-panel="trade">ESTACIÓN</button></div>
+</div>
+<div id="panel" class="hidden"><header><h2 id="panelTitle"></h2><button id="closePanel">×</button></header><div id="panelBody"></div></div>
+<div id="toast"></div>
+<script type="module" src="src/main.js"></script>
+</body></html>
