@@ -19,7 +19,64 @@
 .gameover-title{font-size:38px;letter-spacing:-.06em;margin:0 0 9px}.gameover-copy{font-size:13px;color:#91a5c3;margin:0 0 25px}.gameover-stats{display:flex;justify-content:center;gap:26px;margin:0 0 27px;color:#a3b8d2;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.gameover-stats strong{display:block;color:#ffe28c;font-size:20px;letter-spacing:0;margin-top:5px}
 
 .hangar-screen{display:block;padding:0;background:#070b18;overflow:hidden}.hangar-stars{position:absolute;inset:0;width:100%;height:100%;opacity:.85;pointer-events:none}.hangar-head{position:absolute;z-index:5;top:max(12px,env(safe-area-inset-top));left:clamp(14px,2vw,30px);right:clamp(14px,2vw,30px);height:52px;display:grid;grid-template-columns:auto minmax(150px,1fr) auto auto;align-items:center;gap:18px}.hangar-brand{font-size:11px;font-weight:900;letter-spacing:.2em;color:#8cecff}.hangar-name{min-width:0;display:flex;align-items:center;gap:10px}.hangar-name label,.hangar-credit small{font-size:9px;color:#788eaa;font-weight:850;letter-spacing:.16em;white-space:nowrap}.hangar-name input{width:min(300px,100%);padding:8px 10px;border:1px solid #6edcf533;border-radius:8px;background:#0b1426;color:#effaff;font:700 14px inherit;outline:none}.hangar-name input:focus{border-color:#6edcf5aa}.hangar-credit{display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid #ffd86a40;border-radius:9px;background:#111a2ccc;white-space:nowrap}.hangar-credit strong{color:#ffe28c;font-size:15px}.hangar-back{width:auto;min-width:78px;height:36px;padding:0 13px;font-size:10px}.hangar-layout{position:absolute;inset:76px clamp(14px,2vw,30px) 14px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;min-height:0}.ship-bay,.module-panel{position:relative;border:1px solid #a4d9ff20;background:linear-gradient(145deg,#0b1423d9,#080e1bd9);box-shadow:0 18px 55px #0004;backdrop-filter:blur(8px);border-radius:15px}.ship-bay{display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden}.bay-heading{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #a4d9ff16}.bay-heading strong{font-size:11px;letter-spacing:.17em}.bay-heading span{color:#8298b3;font-size:10px}.grid-stage{position:relative;display:grid;place-items:center;min-height:0;overflow:auto}.ship-grid{width:min(72vh,100%,630px);height:min(72vh,100%,630px);max-width:100%;max-height:100%;aspect-ratio:1;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:repeat(9,minmax(0,1fr));gap:3px;padding:8px}.grid-cell{position:relative;min-width:0;min-height:0;border:1px solid #9ec7ed13;border-radius:4px;background:#0c192a66;cursor:pointer;transition:border-color .12s,background .12s,transform .12s}.grid-cell:hover{border-color:#68dff766;background:#1b354d99}.grid-cell.hull{border-color:#83d5f04d;background:linear-gradient(145deg,#203850,#101d30);box-shadow:inset 0 1px #d9f4ff19}.grid-cell.hull:before{content:"";position:absolute;inset:17%;border:1px solid #a6d9ec24;clip-path:polygon(50% 0,90% 30%,76% 100%,24% 100%,10% 30%)}.grid-cell.selected{outline:2px solid #76edff;outline-offset:1px;z-index:1}.grid-cell.module-cell{padding:2px;border-color:#69dbf488;background:#12283a;box-shadow:0 0 14px #51cfff22,inset 0 0 10px #5bcfff12}.grid-cell.module-cell canvas{width:100%;height:100%;position:relative;inset:auto;pointer-events:none}.grid-cell .cell-remove{position:absolute;right:1px;top:0px;font-size:10px;color:#ff9c9c;text-shadow:0 1px 4px #000;z-index:2}.grid-cell.invalid{animation:cellShake .18s linear 2;border-color:#ff6781}@keyframes cellShake{50%{transform:translateX(2px)}}.builder-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:9px 12px 11px;border-top:1px solid #a4d9ff16}.builder-stat{padding:7px 9px;border:1px solid #a4d9ff18;border-radius:8px;background:#0b1726}.builder-stat span{display:block;color:#8198b1;font-size:8px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}.builder-stat strong{display:block;color:#e6f8ff;font-size:13px;margin-top:3px}.builder-stat small{color:#70d8e8;font-size:9px}.module-panel{display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden}.panel-title{padding:13px 14px;border-bottom:1px solid #a4d9ff16}.panel-title strong{font-size:11px;letter-spacing:.16em}.panel-title p{margin:5px 0 0;color:#8397b1;font-size:10px}.module-browser{display:grid;grid-template-columns:74px minmax(0,1fr);min-height:0}.category-list{display:flex;flex-direction:column;gap:3px;padding:8px 5px;border-right:1px solid #a4d9ff16;overflow:auto}.category-button{display:grid;justify-items:center;gap:4px;min-height:52px;padding:6px 2px;border:1px solid transparent;border-radius:8px;background:transparent;color:#8296af;font-size:8px;font-weight:800;cursor:pointer}.category-button .cat-icon{font-size:18px;color:#9ac7dd;line-height:1}.category-button.active{border-color:#64d9f344;background:#10253a;color:#e9faff}.category-button.active .cat-icon{color:#71e8fa}.module-list{padding:9px;display:flex;flex-direction:column;gap:8px;overflow:auto}.module-option{display:grid;grid-template-columns:40px minmax(0,1fr);gap:9px;align-items:center;padding:8px;border:1px solid #a4d9ff1e;border-radius:10px;background:#0c1727;color:inherit;text-align:left;cursor:pointer}.module-option:hover,.module-option.selected{border-color:#73e4f888;background:#11263a}.module-option canvas{position:relative;inset:auto;width:38px;height:38px;border:1px solid #6ecfe82b;border-radius:7px;background:#102338}.module-info{min-width:0}.module-info strong{display:block;color:#e9f8ff;font-size:10px}.module-info span{display:block;color:#91a8bf;font-size:9px;line-height:1.4;margin-top:3px}.module-info em{color:#ffdf86;font-style:normal;font-weight:800}.placement-hint{position:absolute;bottom:72px;left:50%;transform:translateX(-50%);padding:7px 11px;border:1px solid #62d9f044;border-radius:20px;background:#081322e8;color:#a7c7db;font-size:10px;white-space:nowrap;pointer-events:none}.rotate-notice{display:none}
-@media(orientation:portrait){.rotate-notice{display:flex;position:absolute;z-index:50;inset:0;flex-direction:column;align-items:center;justify-content:center;background:#070b18f2;color:#dff8ff;font-size:18px;font-weight:900;letter-spacing:.12em;text-align:center}.rotate-notice span{margin-top:8px;color:#7d9bb7;font-size:10px}.hangar-layout,.hangar-head{visibility:hidden}}@media(max-width:600px){.menu-card{padding:37px 25px 30px}.hud{top:max(14px,env(safe-area-inset-top));width:calc(100% - 24px)}.hud-card{padding:10px 12px}.health-card{width:47vw}.credits-card{min-width:100px}.health-number{font-size:11px}.credits-value{font-size:20px}#joystick{width:118px;height:118px;left:max(18px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom))}.joy-ring{inset:18px}.joy-center{width:54px;height:54px}}</style>
+/* Compact viewport fit: the page itself never scrolls; only catalog content may. */
+html,body{height:100dvh}
+.screen{padding:min(12px,env(safe-area-inset-top)) 16px min(12px,env(safe-area-inset-bottom));overflow:hidden}
+.menu-card{max-height:calc(100dvh - 24px);overflow:hidden}
+
+/* Hangar — 48px slim header and a 62/38 shipyard split. */
+.hangar-head{top:0;left:12px;right:12px;height:48px;gap:8px}
+.hangar-layout{inset:54px 8px 8px;grid-template-columns:minmax(0,62fr) minmax(0,38fr);gap:8px}
+.ship-bay,.module-panel{border-radius:10px}
+.ship-bay{grid-template-columns:minmax(0,1fr);min-width:0}
+.bay-heading{min-height:28px;padding:5px 9px}
+.bay-heading strong{font-size:9px}.bay-heading span{font-size:8px}
+.grid-stage{min-width:0;min-height:0;overflow:hidden;padding:3px 5px}
+.ship-grid{width:min(100%,calc(100dvh - 124px));height:auto;min-width:0;min-height:0;max-width:100%;max-height:100%;aspect-ratio:1;gap:2px;padding:3px}
+.grid-cell{border-radius:3px}.grid-cell .cell-remove{font-size:8px}
+.placement-hint{bottom:4px;max-width:90%;overflow:hidden;text-overflow:ellipsis;padding:4px 7px;font-size:8px}
+.builder-stats{display:flex;align-items:center;justify-content:space-around;gap:4px;min-height:30px;padding:3px 6px}
+.builder-stat{display:flex;align-items:center;gap:5px;padding:3px 6px;border-radius:6px;white-space:nowrap}
+.builder-stat span{display:inline;font-size:7px}.builder-stat strong{display:inline;font-size:9px;margin:0}.builder-stat small{font-size:7px}
+.panel-title{padding:5px 8px}.panel-title strong{font-size:9px}.panel-title p{margin:2px 0 0;font-size:8px}
+.module-browser{grid-template-columns:48px minmax(0,1fr)}
+.category-list{gap:2px;padding:4px 3px;overflow:hidden}
+.category-button{min-height:38px;padding:3px 1px;font-size:7px}.category-button .cat-icon{font-size:14px}
+.module-list{padding:5px;gap:4px;overflow-y:auto;overflow-x:hidden}
+.module-option{grid-template-columns:30px minmax(0,1fr);gap:5px;padding:4px;border-radius:7px;min-height:43px}
+.module-option canvas{width:28px;height:28px}.module-info strong{font-size:8px}.module-info span{font-size:7px;line-height:1.25;margin-top:1px}
+
+/* Menus and Game Over stay fully inside short landscape viewports. */
+.mark{margin-bottom:8px;font-size:8px}.title{font-size:clamp(28px,7vw,42px)}
+.subtitle{margin:8px 0 12px;font-size:10px}.menu-actions{gap:5px}.action{height:36px;font-size:9px;border-radius:8px}.controls-hint{margin-top:8px;font-size:8px}
+.gameover-title{font-size:28px;margin-bottom:4px}.gameover-copy{font-size:10px;margin-bottom:8px}.gameover-stats{gap:18px;margin-bottom:8px;font-size:8px}.gameover-stats strong{font-size:14px;margin-top:2px}
+.options-copy{margin:0 0 8px;font-size:10px}.sound-toggle{margin-bottom:8px;padding:8px 10px;font-size:10px}
+
+@media(orientation:portrait){
+  .rotate-notice{display:none}
+  .hangar-head{grid-template-columns:auto minmax(70px,1fr) auto auto;gap:5px}
+  .hangar-brand{font-size:7px;letter-spacing:.08em;white-space:nowrap}
+  .hangar-name{gap:0}.hangar-name label{display:none}.hangar-name input{width:100%;min-width:0;height:28px;padding:4px 5px;font-size:10px}
+  .hangar-credit{gap:0;padding:4px 6px}.hangar-credit small{display:none}.hangar-credit strong{font-size:10px}
+  .hangar-back{height:28px;min-width:52px;padding:0 7px;font-size:8px}
+  .hangar-layout{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,62fr) minmax(0,38fr)}
+  .category-button{min-height:28px;gap:2px;padding:2px 1px}.category-button .cat-icon{font-size:12px}
+}
+@media(max-width:600px){
+  .menu-card{padding:18px 16px 16px;width:min(430px,100%)}
+  .hud{top:max(8px,env(safe-area-inset-top));width:calc(100% - 16px)}
+  .hud-card{padding:6px 8px}.health-card{width:47vw}.credits-card{min-width:92px}.health-number{font-size:9px}.credits-value{font-size:16px}
+  #joystick{width:118px;height:118px;left:max(18px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom))}.joy-ring{inset:18px}.joy-center{width:54px;height:54px}
+}
+@media(max-height:390px){
+  .hangar-head{height:44px}.hangar-layout{inset:48px 6px 6px}.hangar-brand{font-size:8px}.hangar-name label,.hangar-credit small{font-size:7px}.hangar-name input{height:28px;padding:4px 7px;font-size:11px}.hangar-credit{padding:5px 7px}.hangar-credit strong{font-size:11px}.hangar-back{height:28px;min-width:58px;font-size:8px}
+  .ship-grid{width:min(100%,calc(100dvh - 112px));height:auto}
+  .bay-heading{min-height:24px;padding:3px 7px}.builder-stats{min-height:26px;padding:2px 5px}
+  .panel-title{padding:4px 7px}.module-browser{grid-template-columns:44px minmax(0,1fr)}.category-button{min-height:34px}
+  .module-option{min-height:38px;padding:3px}.module-option canvas{width:26px;height:26px}
+  .menu-card{padding:12px 18px 10px;border-radius:14px}.mark{margin-bottom:5px}.title{font-size:clamp(26px,8vh,34px)}.subtitle{margin:5px 0 8px}.action{height:32px}.controls-hint{display:none}.gameover-copy{margin-bottom:5px}.gameover-stats{margin-bottom:5px}
+}
+</style>
 </head>
 <body>
 <canvas id="game" aria-label="Top-down space mining game"></canvas><div id="vignette"></div>
